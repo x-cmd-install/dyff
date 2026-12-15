@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.12.0` (2026-04-26)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-15
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 1,921 · **Forks**: 108 · **Open issues**: 133 · **Contributors**: 31
+- **Stars**: 1,921 · **Forks**: 107 · **Open issues**: 133 · **Contributors**: 31
 
 ## Totals (cumulative)
 
-- **Releases**: 86 · **Merged PRs**: 475 · **Open PRs**: 22 · **Closed issues**: 77 · **Open issues**: 56 · **Commits**: 1139
+- **Releases**: 86 · **Merged PRs**: 481 · **Open PRs**: 21 · **Closed issues**: 77 · **Open issues**: 56 · **Commits**: 1151
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 8 | 4 | 0 | 1 | 7 |
-| last60d | 2026-10-15 | 0 | 20 | 6 | 0 | 1 | 20 |
-| 90d | 2026-09-15 | 0 | 31 | 7 | 0 | 1 | 31 |
-| last180d | 2026-06-17 | 0 | 64 | 9 | 0 | 3 | 62 |
-| 360d | 2025-12-19 | 9 | 140 | 13 | 3 | 4 | 138 |
-| last720d | 2024-12-24 | 12 | 237 | 20 | 9 | 15 | 477 |
+| 30d | 2026-11-15 | 0 | 14 | 3 | 0 | 1 | 13 |
+| last60d | 2026-10-16 | 0 | 26 | 5 | 0 | 1 | 26 |
+| 90d | 2026-09-16 | 0 | 37 | 6 | 0 | 1 | 37 |
+| last180d | 2026-06-18 | 0 | 70 | 8 | 0 | 3 | 68 |
+| 360d | 2025-12-20 | 9 | 146 | 12 | 3 | 4 | 144 |
+| last720d | 2024-12-25 | 12 | 243 | 19 | 9 | 15 | 489 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for dyff lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:50:40Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:00:57Z._
