@@ -28,7 +28,7 @@
   binname: dyff
   visiblename: textproc/dyff
   version: 1.12.0
-  origversion: 1.12.0_9
+  origversion: 1.12.0_10
   status: newest
   summary: Diff tool for YAML files, and sometimes JSON
   maintainers:
@@ -123,6 +123,18 @@
     - jceb@e-jc.de
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: dyff
+  visiblename: dyff
+  version: 1.12.0
+  origversion: null
+  status: newest
+  summary: Diff tool for YAML files, and sometimes JSON
+  maintainers:
+    - edli.merkaj@identinet.io
+    - jceb@e-jc.de
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: dyff
   visiblename: dyff
@@ -144,7 +156,7 @@
     - dyff-debugsource
   visiblename: dyff
   version: 1.12.0
-  origversion: 1.12.0-1.4
+  origversion: 1.12.0-1.5
   status: newest
   summary: Diff tool for YAML files, and sometimes JSON
   licenses:
