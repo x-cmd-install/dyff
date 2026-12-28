@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,929 · **Forks**: 109 · **Open issues**: 133 · **Contributors**: 31
+- **Stars**: 1,929 · **Forks**: 108 · **Open issues**: 133 · **Contributors**: 31
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 22 | 1 | 0 | 1 | 22 |
-| last60d | 2026-10-27 | 0 | 38 | 4 | 0 | 1 | 38 |
-| 90d | 2026-09-27 | 0 | 47 | 5 | 0 | 1 | 47 |
-| last180d | 2026-06-29 | 0 | 78 | 8 | 0 | 3 | 78 |
-| 360d | 2025-12-31 | 8 | 156 | 12 | 3 | 4 | 156 |
-| last720d | 2025-01-05 | 12 | 255 | 19 | 9 | 15 | 513 |
+| 30d | 2026-11-28 | 0 | 22 | 1 | 0 | 1 | 22 |
+| last60d | 2026-10-29 | 0 | 37 | 4 | 0 | 1 | 35 |
+| 90d | 2026-09-29 | 0 | 46 | 5 | 0 | 1 | 46 |
+| last180d | 2026-07-01 | 0 | 78 | 7 | 0 | 2 | 77 |
+| 360d | 2026-01-02 | 8 | 156 | 12 | 3 | 4 | 155 |
+| last720d | 2025-01-07 | 12 | 255 | 19 | 9 | 15 | 513 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for dyff lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:31:52Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:28:59Z._
