@@ -14,12 +14,12 @@ x install dyff
 
 ## 代码洞察
 
-合计: **12,210** 行代码（覆盖前 5 种语言、共 **107** 个文件）。
+合计: **12,383** 行代码（覆盖前 5 种语言、共 **109** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 6,133 | 781 | 1,306 | 30 |
-| Yaml | 5,808 | 233 | 139 | 70 |
+| Go | 6,276 | 791 | 1,332 | 30 |
+| Yaml | 5,838 | 233 | 139 | 72 |
 | Json | 198 | 0 | 0 | 5 |
 | Sh | 45 | 25 | 13 | 1 |
 | Makefile | 21 | 19 | 5 | 1 |
@@ -41,40 +41,40 @@ x install dyff
 
 ## 发布
 
-- **最新版本**: `v1.13.0` (2026-12-30)
-- **最近提交**: 2026-12-30
+- **最新版本**: `v1.13.1` (2026-12-31)
+- **最近提交**: 2026-12-31
 - **Release 含资产**: 7 个
 
 ## 流行度
 
-- **Star**: 1,929 · **Fork**: 110 · **开放 issue**: 134 · **贡献者**: 37
+- **Star**: 1,929 · **Fork**: 112 · **开放 issue**: 134 · **贡献者**: 41
 
 ## 累计统计
 
-- **发布数**: 87 · **已合并 PR**: 505 · **开放 PR**: 17 · **已关闭 issue**: 78 · **开放 issue**: 56 · **提交数**: 1195
+- **发布数**: 88 · **已合并 PR**: 513 · **开放 PR**: 14 · **已关闭 issue**: 83 · **开放 issue**: 51 · **提交数**: 1204
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 1 | 29 | 2 | 0 | 2 | 31 |
-| last60d | 2026-11-01 | 1 | 44 | 4 | 0 | 2 | 46 |
-| 90d | 2026-10-02 | 1 | 55 | 4 | 0 | 2 | 58 |
-| last180d | 2026-07-04 | 1 | 88 | 5 | 0 | 3 | 90 |
-| 360d | 2026-01-05 | 9 | 167 | 8 | 3 | 5 | 170 |
-| last720d | 2025-01-10 | 13 | 265 | 15 | 10 | 15 | 529 |
+| 30d | 2026-12-02 | 2 | 35 | 2 | 2 | 0 | 39 |
+| last60d | 2026-11-02 | 2 | 49 | 4 | 2 | 0 | 54 |
+| 90d | 2026-10-03 | 2 | 61 | 4 | 2 | 0 | 66 |
+| last180d | 2026-07-05 | 2 | 95 | 4 | 3 | 0 | 99 |
+| 360d | 2026-01-06 | 10 | 174 | 6 | 6 | 2 | 179 |
+| last720d | 2025-01-11 | 14 | 273 | 12 | 14 | 11 | 538 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [checksums.txt](https://github.com/homeport/dyff/releases/download/v1.13.0/checksums.txt) | 588 B | `other` |
-| [dyff_1.13.0_darwin_amd64.tar.gz](https://github.com/homeport/dyff/releases/download/v1.13.0/dyff_1.13.0_darwin_amd64.tar.gz) | 4.2 MiB | `native/darwin/x64` |
-| [dyff_1.13.0_darwin_arm64.tar.gz](https://github.com/homeport/dyff/releases/download/v1.13.0/dyff_1.13.0_darwin_arm64.tar.gz) | 3.9 MiB | `native/darwin/arm64` |
-| [dyff_1.13.0_linux_amd64.tar.gz](https://github.com/homeport/dyff/releases/download/v1.13.0/dyff_1.13.0_linux_amd64.tar.gz) | 4.2 MiB | `native/linux/x64` |
-| [dyff_1.13.0_linux_arm64.tar.gz](https://github.com/homeport/dyff/releases/download/v1.13.0/dyff_1.13.0_linux_arm64.tar.gz) | 3.8 MiB | `native/linux/arm64` |
-| [dyff_1.13.0_windows_amd64.tar.gz](https://github.com/homeport/dyff/releases/download/v1.13.0/dyff_1.13.0_windows_amd64.tar.gz) | 4.3 MiB | `native/win/x64` |
-| [dyff_1.13.0_windows_arm64.tar.gz](https://github.com/homeport/dyff/releases/download/v1.13.0/dyff_1.13.0_windows_arm64.tar.gz) | 3.8 MiB | `native/win/arm64` |
+| [checksums.txt](https://github.com/homeport/dyff/releases/download/v1.13.1/checksums.txt) | 588 B | `other` |
+| [dyff_1.13.1_darwin_amd64.tar.gz](https://github.com/homeport/dyff/releases/download/v1.13.1/dyff_1.13.1_darwin_amd64.tar.gz) | 4.2 MiB | `native/darwin/x64` |
+| [dyff_1.13.1_darwin_arm64.tar.gz](https://github.com/homeport/dyff/releases/download/v1.13.1/dyff_1.13.1_darwin_arm64.tar.gz) | 3.9 MiB | `native/darwin/arm64` |
+| [dyff_1.13.1_linux_amd64.tar.gz](https://github.com/homeport/dyff/releases/download/v1.13.1/dyff_1.13.1_linux_amd64.tar.gz) | 4.2 MiB | `native/linux/x64` |
+| [dyff_1.13.1_linux_arm64.tar.gz](https://github.com/homeport/dyff/releases/download/v1.13.1/dyff_1.13.1_linux_arm64.tar.gz) | 3.8 MiB | `native/linux/arm64` |
+| [dyff_1.13.1_windows_amd64.tar.gz](https://github.com/homeport/dyff/releases/download/v1.13.1/dyff_1.13.1_windows_amd64.tar.gz) | 4.3 MiB | `native/win/x64` |
+| [dyff_1.13.1_windows_arm64.tar.gz](https://github.com/homeport/dyff/releases/download/v1.13.1/dyff_1.13.1_windows_arm64.tar.gz) | 3.8 MiB | `native/win/arm64` |
 
 ## 改进这些数据
 
@@ -85,4 +85,4 @@ dyff 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T07:16:30Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T07:32:46Z._
