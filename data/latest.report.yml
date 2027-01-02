@@ -2,101 +2,101 @@ about:
   description: "/ˈdʏf/ - diff tool for YAML files, and sometimes JSON"
   license: MIT
   homepage: 
-  head: 51f0faf
+  head: 71946b2
   archived: false
-  latestVersion: "v1.13.1"
-  latestRelease: "v1.13.1"
+  latestVersion: "v1.14.0"
+  latestRelease: "v1.14.0"
   latestPrerelease: "v0.4-alpha"
-  collectedAt: 2027-01-01T07:32:22Z
+  collectedAt: 2027-01-02T07:08:50Z
 timeline:
   created: 2018-03-09
-  lastCommit: 2026-12-31
-  lastVersion: 2026-12-31
-  lastRelease: 2026-12-31
+  lastCommit: 2027-01-01
+  lastVersion: 2027-01-01
+  lastRelease: 2027-01-01
   lastPrerelease: 2018-04-20
 popularity:
   star: 1929
   watcher: 9
-  fork: 112
-  release: 88
-  contributor: 41
-  pullRequest: 646
+  fork: 113
+  release: 89
+  contributor: 43
+  pullRequest: 648
   issue: 134
 language:
-  Go: 262362
+  Go: 278207
   Shell: 3370
-  Makefile: 1518
-totalBytes: 267250
+  Makefile: 1576
+totalBytes: 283153
 recent:
   last30d:
-    since: 2026-12-02
-    release: 2
-    mergedPR: 35
+    since: 2026-12-03
+    release: 3
+    mergedPR: 38
+    openPR: 1
+    closedIssue: 2
+    openIssue: 0
+    commit: 49
+  last60d:
+    since: 2026-11-03
+    release: 3
+    mergedPR: 52
     openPR: 2
     closedIssue: 2
     openIssue: 0
-    commit: 39
-  last60d:
-    since: 2026-11-02
-    release: 2
-    mergedPR: 49
-    openPR: 4
-    closedIssue: 2
-    openIssue: 0
-    commit: 54
+    commit: 64
   last90d:
-    since: 2026-10-03
-    release: 2
-    mergedPR: 61
-    openPR: 4
+    since: 2026-10-04
+    release: 3
+    mergedPR: 65
+    openPR: 2
     closedIssue: 2
     openIssue: 0
-    commit: 66
+    commit: 77
   last180d:
-    since: 2026-07-05
-    release: 2
-    mergedPR: 95
-    openPR: 4
+    since: 2026-07-06
+    release: 3
+    mergedPR: 98
+    openPR: 2
     closedIssue: 3
     openIssue: 0
-    commit: 99
+    commit: 110
   last360d:
-    since: 2026-01-06
-    release: 10
-    mergedPR: 174
-    openPR: 6
+    since: 2026-01-07
+    release: 11
+    mergedPR: 178
+    openPR: 4
     closedIssue: 6
     openIssue: 2
-    commit: 179
+    commit: 190
   last720d:
-    since: 2025-01-11
-    release: 14
-    mergedPR: 273
-    openPR: 12
-    closedIssue: 14
-    openIssue: 11
-    commit: 538
+    since: 2025-01-12
+    release: 15
+    mergedPR: 277
+    openPR: 10
+    closedIssue: 15
+    openIssue: 10
+    commit: 549
 total:
-  release: 88
-  mergedPR: 513
-  openPR: 14
-  closedIssue: 83
-  openIssue: 51
-  commit: 1204
+  release: 89
+  mergedPR: 517
+  openPR: 12
+  closedIssue: 84
+  openIssue: 50
+  commit: 1215
 ---
 path: /home/runner/.x-repo/github.com/homeport/dyff
-collectedAt: 2027-01-01T07:32:24Z
+collectedAt: 2027-01-02T07:08:51Z
 loc:
   Go:
-    code: 6276
-    comments: 791
-    blanks: 1332
-    files: 30
+    code: 6623
+    comments: 829
+    blanks: 1426
+    files: 31
   Yaml:
-    code: 5838
+    code: 5925
     comments: 233
     blanks: 139
-    files: 72
+    files: 77
   Json:
     code: 198
     comments: 0
@@ -108,9 +108,9 @@ loc:
     blanks: 13
     files: 1
   Makefile:
-    code: 21
+    code: 26
     comments: 19
-    blanks: 5
+    blanks: 6
     files: 1
   Toml:
     code: 5
@@ -128,10 +128,10 @@ loc:
     blanks: 4
     files: 3
 total:
-  code: 12408
-  comments: 1213
-  blanks: 1566
-  files: 116
+  code: 12847
+  comments: 1251
+  blanks: 1661
+  files: 122
 ---
 date: "2026-11-30"
 repo:
@@ -245,4 +245,4 @@ checks:
       - 'Info:   0 out of   4 third-party GitHubAction dependencies pinned'
       - 'Info:   1 out of   2 goCommand dependencies pinned'
 ---
-{"id":505216451,"author":{"login":"harbourmaster","id":79510596,"node_id":"MDQ6VXNlcjc5NTEwNTk2","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOB20f3M4eHP3D","tag_name":"v1.13.1","target_commitish":"main","name":"dyff release v1.13.1","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-31T10:25:28Z","updated_at":"2026-12-31T10:30:11Z","published_at":"2026-12-31T10:28:07Z","assets":[{"id":977408725,"node_id":"RA_kwDOB20f3M46QhLV","name":"checksums.txt","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"text/plain; charset=utf-8","state":"uploaded","size":588,"digest":"sha256:ed465dcf839f39f3dda9c88439f0bc8b31dc6588469a392ce162aa945d350f2a","download_count":363,"created_at":"2026-12-31T10:30:04Z","updated_at":"2026-12-31T10:30:04Z"},{"id":977408723,"node_id":"RA_kwDOB20f3M46QhLT","name":"dyff_1.13.1_darwin_amd64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":4454482,"digest":"sha256:c99b46c2c9a56a1cf2a3e1c91f1f25444a8f908461303e85f86d711e6411eb43","download_count":26,"created_at":"2026-12-31T10:30:04Z","updated_at":"2026-12-31T10:30:05Z"},{"id":977408712,"node_id":"RA_kwDOB20f3M46QhLI","name":"dyff_1.13.1_darwin_arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":4095495,"digest":"sha256:54c602cc435c374e76e6e2c5640668a1c95e5cac84c90c3117252ce3b47a4b88","download_count":98,"created_at":"2026-12-31T10:30:04Z","updated_at":"2026-12-31T10:30:11Z"},{"id":977408616,"node_id":"RA_kwDOB20f3M46QhJo","name":"dyff_1.13.1_linux_amd64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":4373286,"digest":"sha256:d88b063753088d5761eed6f27fc83db030eaa6b5b3655d86c51e5cf39a881c88","download_count":798,"created_at":"2026-12-31T10:30:02Z","updated_at":"2026-12-31T10:30:03Z"},{"id":977408620,"node_id":"RA_kwDOB20f3M46QhJs","name":"dyff_1.13.1_linux_arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":3936951,"digest":"sha256:f420724e75023fb1d16e0855a8b64d6f29bc74d94ef51acdc63d5c20626a929f","download_count":96,"created_at":"2026-12-31T10:30:02Z","updated_at":"2026-12-31T10:30:03Z"},{"id":977408604,"node_id":"RA_kwDOB20f3M46QhJc","name":"dyff_1.13.1_windows_amd64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":4517752,"digest":"sha256:9d14e58e61b94a048ebdd5b201d796627162b481300256b4a98ddb4e6de543ab","download_count":57,"created_at":"2026-12-31T10:30:02Z","updated_at":"2026-12-31T10:30:11Z"},{"id":977408622,"node_id":"RA_kwDOB20f3M46QhJu","name":"dyff_1.13.1_windows_arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":4018920,"digest":"sha256:b8d2ea23a1030af42a7f25afcac2f551e56d89a4438bae9109b0c3fb3766defc","download_count":24,"created_at":"2026-12-31T10:30:02Z","updated_at":"2026-12-31T10:30:03Z"}],"body":"## What's Changed\n* build(deps): bump github.com/onsi/gomega from 1.47.5 to 1.47.6 by @dependabot[bot] in https://github.com/homeport/dyff/pull/773\n* build(deps): bump github.com/onsi/ginkgo/v2 from 2.40.4 to 2.40.5 by @dependabot[bot] in https://github.com/homeport/dyff/pull/772\n* fix: indent every line of multi-line yaml comments by @cwrau in https://github.com/homeport/dyff/pull/722\n* fix: correct unbalanced parentheses in output by @wolfpeyton in https://github.com/homeport/dyff/pull/700\n* fix: avoid mutating YAML nodes in-place when FormatStrings is enabled by @TvdW in https://github.com/homeport/dyff/pull/677\n* Fix multiline context showing file start and end by @vulragrag-star in https://github.com/homeport/dyff/pull/709\n* Show custom YAML tags in type change output by @firefly293 in https://github.com/homeport/dyff/pull/774\n* Consolidate verification workflows by @HeavyWombat in https://github.com/homeport/dyff/pull/777\n* Compare YAML numbers by decoded value by @Malekabokhatwa in https://github.com/homeport/dyff/pull/776\n\n## New Contributors\n* @wolfpeyton made their first contribution in https://github.com/homeport/dyff/pull/700\n* @TvdW made their first contribution in https://github.com/homeport/dyff/pull/677\n* @vulragrag-star made their first contribution in https://github.com/homeport/dyff/pull/709\n* @firefly293 made their first contribution in https://github.com/homeport/dyff/pull/774\n* @Malekabokhatwa made their first contribution in https://github.com/homeport/dyff/pull/776\n\n**Full Changelog**: https://github.com/homeport/dyff/compare/v1.13.0...v1.13.1","mentions_count":8}
+{"id":506646664,"author":{"login":"harbourmaster","id":79510596,"node_id":"MDQ6VXNlcjc5NTEwNTk2","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOB20f3M4eMtCI","tag_name":"v1.14.0","target_commitish":"main","name":"dyff release v1.14.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2027-01-01T16:08:11Z","updated_at":"2027-01-01T16:11:49Z","published_at":"2027-01-01T16:10:08Z","assets":[{"id":984623423,"node_id":"RA_kwDOB20f3M46sCk_","name":"checksums.txt","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"text/plain; charset=utf-8","state":"uploaded","size":588,"digest":"sha256:9d42e3e8e7f0eb9cf120d03f183164ad3a845f92f5e03fa8d32df231977f25bd","download_count":143,"created_at":"2027-01-01T16:11:42Z","updated_at":"2027-01-01T16:11:42Z"},{"id":984623421,"node_id":"RA_kwDOB20f3M46sCk9","name":"dyff_1.14.0_darwin_amd64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":4457868,"digest":"sha256:7c469d1fce59aff2cd820ecd0c67f4dcde5378099dd840cc4605805d4010e12d","download_count":21,"created_at":"2027-01-01T16:11:42Z","updated_at":"2027-01-01T16:11:43Z"},{"id":984623415,"node_id":"RA_kwDOB20f3M46sCk3","name":"dyff_1.14.0_darwin_arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":4098641,"digest":"sha256:56058a209e8cfdf9b34584021ed31ed328b14316f0a6435650b47e8247cf5365","download_count":56,"created_at":"2027-01-01T16:11:42Z","updated_at":"2027-01-01T16:11:49Z"},{"id":984623338,"node_id":"RA_kwDOB20f3M46sCjq","name":"dyff_1.14.0_linux_amd64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":4377980,"digest":"sha256:44582122643a18e1f956159050d0ac8951e7dec97efd075bcf6a4475fbd2c6e0","download_count":646,"created_at":"2027-01-01T16:11:40Z","updated_at":"2027-01-01T16:11:41Z"},{"id":984623333,"node_id":"RA_kwDOB20f3M46sCjl","name":"dyff_1.14.0_linux_arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":3940528,"digest":"sha256:948ecfed24e0876af6af5b9c18232d5fcf325e825689af287e226602f3b11d32","download_count":80,"created_at":"2027-01-01T16:11:40Z","updated_at":"2027-01-01T16:11:41Z"},{"id":984623339,"node_id":"RA_kwDOB20f3M46sCjr","name":"dyff_1.14.0_windows_amd64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":4522447,"digest":"sha256:223380f98197a00483b201e47357901e32e4ca81a0e6223ac90b91a7657e5f50","download_count":45,"created_at":"2027-01-01T16:11:40Z","updated_at":"2027-01-01T16:11:41Z"},{"id":984623336,"node_id":"RA_kwDOB20f3M46sCjo","name":"dyff_1.14.0_windows_arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":4021659,"digest":"sha256:27708daddb6a3d13bbba3f777162f263c0babe5f1bdd4030f880edbd9b1041d4","download_count":19,"created_at":"2027-01-01T16:11:40Z","updated_at":"2027-01-01T16:11:41Z"}],"body":"## What's Changed\n* Set explicit release workflow permissions by @HeavyWombat in https://github.com/homeport/dyff/pull/779\n* feat: make the plain YAML document separator configurable by @tuandtb0801 in https://github.com/homeport/dyff/pull/778\n* Add Terminal Index README badge by @HeavyWombat in https://github.com/homeport/dyff/pull/780\n* feat: chomp block scalars by @iNoahNothing in https://github.com/homeport/dyff/pull/501\n* feat: separate non-adjacent multiline changes when context is 0 by @tuandtb0801 in https://github.com/homeport/dyff/pull/781\n* Refactor human output formatting by @HeavyWombat in https://github.com/homeport/dyff/pull/782\n* Detect type changes inside list entries by @conorbronsdon in https://github.com/homeport/dyff/pull/775\n* feat: add list compare style flag with index mode by @jscaltreto in https://github.com/homeport/dyff/pull/726\n\n## New Contributors\n* @tuandtb0801 made their first contribution in https://github.com/homeport/dyff/pull/778\n* @conorbronsdon made their first contribution in https://github.com/homeport/dyff/pull/775\n* @jscaltreto made their first contribution in https://github.com/homeport/dyff/pull/726\n\n**Full Changelog**: https://github.com/homeport/dyff/compare/v1.13.1...v1.14.0","mentions_count":5}
